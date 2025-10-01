@@ -58,11 +58,11 @@ function statutTache() {
 }
 
 function uniquementTache() {
-  console.log("1. Afficher les tache terminer ");
-  console.log("2. Afficher les tache en attente ");
+  console.log("1. Afficher les tache terminer");
+  console.log("2. Afficher les tache en attente");
   let Afficher = +prompt("Choisissez une option: ");
   if (Afficher == 1) {
-    let terminer = taches.filter((t) => t.isDone == true);
+    let terminer = taches.filter((t)  => t.isDone == true);
     terminer.forEach((taches) =>
       console.log(
         "Id: " +
@@ -74,7 +74,7 @@ function uniquementTache() {
       )
     );
   } else if (Afficher == 2) {
-    let terminer = taches.filter((t) => t.isDone == false);
+    let terminer = taches.filter((t)  => t.isDone == false);
     terminer.forEach((taches) =>
       console.log(
         "Id: " +
@@ -158,3 +158,4 @@ function main() {
 }
 
 main();
+
